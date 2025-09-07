@@ -1,4 +1,4 @@
-# Settings App Automation Framework
+# iOS App Automation Framework
 **TypeScript + Appium + WebdriverIO + Mocha**
 
 A comprehensive iOS Settings app automation framework built with modern TypeScript, WebdriverIO, and Mocha testing framework.
