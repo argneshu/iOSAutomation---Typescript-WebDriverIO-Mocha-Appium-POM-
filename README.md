@@ -7,7 +7,7 @@ A comprehensive iOS Settings app automation framework built with modern TypeScri
 
 ## 🎯 Overview
 
-This framework automates iOS Settings app testing, specifically designed to:
+This framework automates iOS Settings app testing, specifically designed to automate such workflows:
 - Launch Settings app on iPhone 15 Pro Max simulator
 - Navigate through General > About sections
 - Verify Songs count is '0'
@@ -75,7 +75,7 @@ chmod +x scripts/run-tests.sh
 
 ## 📱 Test Scenarios
 
-### Main Test Case: `SettingPageTest`
+### Test Case: `SettingPageTest`
 **Objective**: Launch Settings app, navigate to General > About and verify Songs count is '0'
 
 **Test Flow**:
@@ -334,13 +334,6 @@ See [Migration Guide](docs/MIGRATION_GUIDE.md) for detailed conversion steps.
 - **Modern Patterns**: Async/await, ES6+ features
 - **Better Debugging**: Source maps and detailed error messages
 - **Faster Execution**: Optimized WebdriverIO commands
-
-### 🎯 Specific to Settings App Testing
-- **Targeted Selectors**: iOS-specific element strategies
-- **Screenshots**: Visual verification of each step
-- **Robust Navigation**: Handles Settings app navigation reliably
-- **Data Verification**: Specific methods for Songs count validation
-- **Device Support**: Configured for iPhone 15 Pro Max iOS 17.0
 
 ## 🤝 Contributing
 
